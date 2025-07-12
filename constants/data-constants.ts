@@ -54,6 +54,7 @@ export const clientImage = [
   "/assets/nh.png",
   "/assets/prisa.png",
   "/assets/rsc.png",
+  "/assets/nucalale.png",
 ];
 
 export const defaultKeywords = [

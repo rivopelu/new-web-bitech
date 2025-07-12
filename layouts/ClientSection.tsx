@@ -14,6 +14,7 @@ import {
 
 import { PageContainer } from "@/components/PageContainer";
 import { useDataConstants } from "@/hooks/useDataConstants";
+import { clientImage } from "@/constants/data-constants";
 
 export function ClientSection() {
   const data = useDataConstants();
@@ -146,22 +147,22 @@ export function ClientSection() {
 
             {/* Logo Grid */}
             <div className=" flex flex-wrap items-center justify-center md:grid-cols-3 lg:grid-cols-4 gap-6 lg:gap-8">
-              {data.brandList.map((brand, i) => (
+              {clientImage.map((brand, i) => (
                 <motion.div
                   key={i}
                   variants={logoVariants}
                   whileHover={{ scale: 1.05, y: -2 }}
                   whileTap={{ scale: 0.95 }}
-                  className="group w-[20%]"
+                  className="group w-[25%]"
                 >
                   <Card className="border-0 shadow-md hover:shadow-xl transition-all duration-300  ">
                     <CardBody className="p-6 lg:p-8 flex items-center justify-center min-h-[120px]">
                       <div className="relative w-full h-full flex items-center justify-center">
                         <Image
-                          alt={brand.name}
+                          alt={brand}
                           className="max-w-full h-14 max-h-full object-contain filter grayscale group-hover:grayscale-0 transition-all duration-300"
                           height={80}
-                          src={brand.image}
+                          src={brand}
                           width={120}
                         />
                       </div>
