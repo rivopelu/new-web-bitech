@@ -14,10 +14,6 @@ export const dataListOverview = [
     "Dapatkan panduan komprehensif dalam melakukan transformasi digital yang efektif dan terukur.",
   ],
   [
-    "Keunggulan Kompetitif: ",
-    "Tingkatkan daya saing bisnis Anda dengan inovasi teknologi yang relevan dan tepat guna.",
-  ],
-  [
     "Tim Profesional: ",
     "Didukung oleh tim ahli yang berpengalaman dalam berbagai industri teknologi.",
   ],

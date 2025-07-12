@@ -11,11 +11,6 @@ export function useDataConstants() {
       path: "/service",
     },
     {
-      label: "Blogs",
-      path: "/blogs",
-    },
-
-    {
       label: "Kontak",
       path: "/#contact",
     },
@@ -47,37 +42,38 @@ export function useDataConstants() {
   const brandList = [
     {
       name: "Maxxi Tani Taknologi",
-      image: "/assets/brand/mtt.png",
+      image: "/assets/mtt.png",
     },
     {
       name: "Maxxi Agri Indonesia",
-      image: "/assets/brand/mai.png",
+      image: "/assets/mai.png",
     },
     {
       name: "FAIR Indonesia",
-      image: "/assets/brand/fair.png",
+      image: "/assets/fair.png",
     },
     {
       name: "Ally And Co",
-      image: "/assets/brand/anc.png",
+      image: "/assets/anc.png",
     },
     {
       name: "Kawanua Live Count",
-      image: "/assets/brand/klc.png",
+      image: "/assets/klc.png",
     },
 
     {
       name: "News Hive Indonesia",
-      image: "/assets/brand/nh.png",
+      image: "/assets/nh.png",
     },
     {
       name: "prisa.id",
-      image: "/assets/brand/prisa.png",
+      image: "/assets/prisa.png",
     },
     {
-      name: "lewatihari.com",
-      image: "/assets/brand/lh.png",
+      name: "nucalale",
+      image: "/assets/nucalale.png",
     },
+
   ];
 
   return {

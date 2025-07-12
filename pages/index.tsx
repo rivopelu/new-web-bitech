@@ -15,8 +15,8 @@ export default function IndexPage() {
       <div className={"grid gap-32"}>
         <HomePage />
         <OverviewSection />
-        <ServiceSection />
         <ClientSection />
+        <ServiceSection />
         <DescriptionSection />
         <TechSection />
         <Divider />

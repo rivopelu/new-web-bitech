@@ -45,7 +45,7 @@ export function Footer() {
                 "md:ext-end text-center w-full  lg:text-end text-xs text-slate-500"
               }
             >
-              © {new Date().getFullYear()} - PT BITUNG TEKNOLOGI DIGITAL
+              © {new Date().getFullYear()} - bitech.id
             </p>
           </div>
         </div>
